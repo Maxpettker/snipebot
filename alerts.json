@@ -1,4 +1,313 @@
 {
-  "checked_at": null,
-  "new_items": []
+  "checked_at": "2026-11-27T19:46:43.768206+00:00",
+  "new_items": [
+    {
+      "title": ", , Coole Trackpants von Nike, Marke: Nike, Zustand: Sehr gut, Größe: M, 11.00 €, 12.25 €",
+      "price": 11.0,
+      "url": "https://www.vinted.de/items/10993632401-coole-trackpants-von-nike",
+      "rule": "Trackpants <= 11",
+      "id": "d4783bc26ab52ff5b801"
+    },
+    {
+      "title": ", , Adidas Originals Trainingshose Türkis M Unisex Trackpants Retro Vintage Sporthose Gym, Marke: adidas, Zustand: Zufriedenstellend, Größe: M, 5.00 €, 5.95 €",
+      "price": 5.0,
+      "url": "https://www.vinted.de/items/10993146114-adidas-originals-trainingshose-turkis-m-unisex-trackpants-retro-vintage-sporthose-gym",
+      "rule": "Trackpants <= 11",
+      "id": "f12425cbce86742150df"
+    },
+    {
+      "title": ", , Trackpants, Marke: FILA, Zustand: Gut, Größe: S, 5.00 €, 5.95 €",
+      "price": 5.0,
+      "url": "https://www.vinted.de/items/10992915998-trackpants",
+      "rule": "Trackpants <= 11",
+      "id": "a22ab8dd1712e6413ebc"
+    },
+    {
+      "title": ", , Adidas Originals Baby Trainingsanzug 2-teilig – Rot, Gr. 68, Marke: adidas, Zustand: Sehr gut, Größe: 6-9 Monate / 68, 15.00 €, 16.45 €",
+      "price": 15.0,
+      "url": "https://www.vinted.de/items/10993773644-adidas-originals-baby-trainingsanzug-2-teilig-rot-gr-68",
+      "rule": "Nike/Fußball Trainingsanzüge <= 20",
+      "id": "9a102f3238cb0dbe2342"
+    },
+    {
+      "title": ", , Women's Adidas Primegreen 3-Stripes Track Pants – Coral Red / Pink (Size M), Marke: adidas, Zustand: Sehr gut, Größe: M, 14.99 €, 16.44 €",
+      "price": 14.99,
+      "url": "https://www.vinted.de/items/10993777166-womens-adidas-primegreen-3-stripes-track-pants-coral-red-pink-size-m",
+      "rule": "Nike/Fußball Trainingsanzüge <= 20",
+      "id": "27ca65a608697551be09"
+    },
+    {
+      "title": ", , Nike joggingbroek, Marke: Nike, Zustand: Sehr gut, Größe: L, 12.00 €, 13.30 €",
+      "price": 12.0,
+      "url": "https://www.vinted.de/items/10993781334-nike-joggingbroek",
+      "rule": "Nike/Fußball Trainingsanzüge <= 20",
+      "id": "5b2336ffbbb88077f9b9"
+    },
+    {
+      "title": ", , Nike Sporthose. Gr. S, Marke: Nike, Zustand: Gut, Größe: S, 4.00 €, 4.90 €",
+      "price": 4.0,
+      "url": "https://www.vinted.de/items/10993780374-nike-sporthose-gr-s",
+      "rule": "Nike/Fußball Trainingsanzüge <= 20",
+      "id": "5f6b7f88b7bf5a02f741"
+    },
+    {
+      "title": ", , Tennisrock, Marke: Nike, Zustand: Sehr gut, Größe: XS, 10.00 €, 11.20 €",
+      "price": 10.0,
+      "url": "https://www.vinted.de/items/10993778279-tennisrock",
+      "rule": "Nike/Fußball Trainingsanzüge <= 20",
+      "id": "ac74f33012374bb1792d"
+    },
+    {
+      "title": ", , Pantalone tuta adidas, Marke: adidas, Zustand: Sehr gut, Größe: M, 15.00 €, 16.45 €",
+      "price": 15.0,
+      "url": "https://www.vinted.de/items/10993778933-pantalone-tuta-adidas",
+      "rule": "Nike/Fußball Trainingsanzüge <= 20",
+      "id": "b9a392a047bff99e965a"
+    },
+    {
+      "title": ", , Maillot équipe de France, Marke: Nike, Zustand: Gut, Größe: L, 15.00 €, 16.45 €",
+      "price": 15.0,
+      "url": "https://www.vinted.de/items/10993780255-maillot-equipe-de-france",
+      "rule": "Nike/Fußball Trainingsanzüge <= 20",
+      "id": "eca57c065c0c3d3da078"
+    },
+    {
+      "title": ", , Nike Golden State Warriors Jersey, Marke: Nike, Zustand: Neu, ohne Etikett, Größe: S, 3.00 €, 3.85 €",
+      "price": 3.0,
+      "url": "https://www.vinted.de/items/10993774817-nike-golden-state-warriors-jersey",
+      "rule": "Nike/Fußball Trainingsanzüge <= 20",
+      "id": "b1670821b0fd76d33d42"
+    },
+    {
+      "title": ", , Brassière nike, Marke: Nike, Zustand: Sehr gut, Größe: XS, 10.00 €, 11.20 €",
+      "price": 10.0,
+      "url": "https://www.vinted.de/items/10993774411-brassiere-nike",
+      "rule": "Nike/Fußball Trainingsanzüge <= 20",
+      "id": "ac870c947b3eedfc4bbb"
+    },
+    {
+      "title": ", , Sportshorts Gr. 164 Adidas, Marke: adidas, Zustand: Gut, Größe: S, 3.00 €, 3.85 €",
+      "price": 3.0,
+      "url": "https://www.vinted.de/items/10993771683-sportshorts-gr-164-adidas",
+      "rule": "Nike/Fußball Trainingsanzüge <= 20",
+      "id": "53e06feb54af5fa3ac27"
+    },
+    {
+      "title": ", , Adidas sportbroek in maat S, Marke: adidas, Zustand: Sehr gut, Größe: S, 9.00 €, 10.15 €",
+      "price": 9.0,
+      "url": "https://www.vinted.de/items/10993768873-adidas-sportbroek-in-maat-s",
+      "rule": "Nike/Fußball Trainingsanzüge <= 20",
+      "id": "7cd6915385259d5a0250"
+    },
+    {
+      "title": ", , Adidas Pantaloncini Blu Navy Maxi Logo Bianco – Shorts Sportivi Streetwear, Marke: adidas, Zustand: Neu, ohne Etikett, Größe: L, 10.00 €, 11.20 €",
+      "price": 10.0,
+      "url": "https://www.vinted.de/items/10993772424-adidas-pantaloncini-blu-navy-maxi-logo-bianco-shorts-sportivi-streetwear",
+      "rule": "Nike/Fußball Trainingsanzüge <= 20",
+      "id": "4636c8f7792653afe977"
+    },
+    {
+      "title": ", , Shorts 40, Marke: adidas, Zustand: Gut, Größe: L, 5.00 €, 5.95 €",
+      "price": 5.0,
+      "url": "https://www.vinted.de/items/10993768406-shorts-40",
+      "rule": "Nike/Fußball Trainingsanzüge <= 20",
+      "id": "7adbe011f2dd960c5f08"
+    },
+    {
+      "title": ", , Reading Football Club Puma Shirt, Marke: Puma, Zustand: Sehr gut, Größe: M, 16.00 €, 17.50 €",
+      "price": 16.0,
+      "url": "https://www.vinted.de/items/10993771032-reading-football-club-puma-shirt",
+      "rule": "Nike/Fußball Trainingsanzüge <= 20",
+      "id": "3b68d83bf6e2771c6eeb"
+    },
+    {
+      "title": ", , Adidas training pants, Marke: adidas, Zustand: Sehr gut, Größe: M, 15.00 €, 16.45 €",
+      "price": 15.0,
+      "url": "https://www.vinted.de/items/10993684188-adidas-training-pants",
+      "rule": "Nike/Fußball Trainingsanzüge <= 20",
+      "id": "b85f2cd37aa193b03bdd"
+    },
+    {
+      "title": ", , Nike pro short, Marke: Nike, Zustand: Gut, Größe: S, 4.00 €, 4.90 €",
+      "price": 4.0,
+      "url": "https://www.vinted.de/items/10993765772-nike-pro-short",
+      "rule": "Nike/Fußball Trainingsanzüge <= 20",
+      "id": "a5d5adc47a58cc1ef56b"
+    },
+    {
+      "title": ", , Ralph Lauren Polo joggingbroek donkerblauw maat 2T, Marke: Polo Ralph Lauren, Zustand: Sehr gut, Größe: 24–36 Monate / 92, 10.00 €, 11.20 €",
+      "price": 10.0,
+      "url": "https://www.vinted.de/items/10993775065-ralph-lauren-polo-joggingbroek-donkerblauw-maat-2t",
+      "rule": "Ralph Lauren/Lacoste Polos <= 15",
+      "id": "ecd5e73c25008de44f83"
+    },
+    {
+      "title": ", , Trui zonder mouwen ralph lauren, Marke: Polo Ralph Lauren, Zustand: Sehr gut, Größe: 24–36 Monate / 92, 8.00 €, 9.10 €",
+      "price": 8.0,
+      "url": "https://www.vinted.de/items/10993778516-trui-zonder-mouwen-ralph-lauren",
+      "rule": "Ralph Lauren/Lacoste Polos <= 15",
+      "id": "9a3cc587531d0ae79302"
+    },
+    {
+      "title": ", , Grijze Ralph Lauren T shirt, Marke: Polo Ralph Lauren, Zustand: Sehr gut, Größe: L, 12.50 €, 13.83 €",
+      "price": 12.5,
+      "url": "https://www.vinted.de/items/10988940305-grijze-ralph-lauren-t-shirt",
+      "rule": "Ralph Lauren/Lacoste Polos <= 15",
+      "id": "77da9a904569ec3dca49"
+    },
+    {
+      "title": ", , Chemise polo Ralph Lauren à carreau ~ M enfant, Marke: Polo Ralph Lauren, Zustand: Sehr gut, Größe: M, 15.00 €, 16.45 €",
+      "price": 15.0,
+      "url": "https://www.vinted.de/items/10993716429-chemise-polo-ralph-lauren-a-carreau-m-enfant",
+      "rule": "Ralph Lauren/Lacoste Polos <= 15",
+      "id": "cf1db948c86d79cb695f"
+    },
+    {
+      "title": ", , Jeans Ralph Lauren Sz. 25 (Tompkins), Marke: Polo Ralph Lauren, Zustand: Gut, Größe: XS, 15.00 €, 16.45 €",
+      "price": 15.0,
+      "url": "https://www.vinted.de/items/10993778405-jeans-ralph-lauren-sz-25-tompkins",
+      "rule": "Ralph Lauren/Lacoste Polos <= 15",
+      "id": "83c8b47fab49d14e65f0"
+    },
+    {
+      "title": ", , Polo manches longues, Marke: Lacoste, Zustand: Sehr gut, Größe: 4 Jahre / 104, 8.00 €, 9.10 €",
+      "price": 8.0,
+      "url": "https://www.vinted.de/items/10993761613-polo-manches-longues",
+      "rule": "Ralph Lauren/Lacoste Polos <= 15",
+      "id": "90c6e9896c2dbcc178f2"
+    },
+    {
+      "title": ", , T-shirt manches longues Polo Ralph Lauren noir - Taille 14-16 ans (équivaut XS/S adulte), Marke: Polo Ralph Lauren, Zustand: Gut, Größe: 14 Jahre / 164, 6.00 €, 7.00 €",
+      "price": 6.0,
+      "url": "https://www.vinted.de/items/10993770490-t-shirt-manches-longues-polo-ralph-lauren-noir-taille-14-16-ans-equivaut-xss-adulte",
+      "rule": "Ralph Lauren/Lacoste Polos <= 15",
+      "id": "95878b5e5aae5b74e100"
+    },
+    {
+      "title": ", , Pull Ralph Lauren 6-7ans, Marke: Polo Ralph Lauren, Zustand: Sehr gut, Größe: 7 Jahre / 122, 12.00 €, 13.30 €",
+      "price": 12.0,
+      "url": "https://www.vinted.de/items/10993768720-pull-ralph-lauren-6-7ans",
+      "rule": "Ralph Lauren/Lacoste Polos <= 15",
+      "id": "a1153f46c9576e8c1b3f"
+    },
+    {
+      "title": ", , Polo Ralph Lauren  taille L – décoloration – homme, Marke: Ralph Lauren, Zustand: Gut, Größe: L, 15.00 €, 16.45 €",
+      "price": 15.0,
+      "url": "https://www.vinted.de/items/10993756066-polo-ralph-lauren-taille-l-decoloration-homme",
+      "rule": "Ralph Lauren/Lacoste Polos <= 15",
+      "id": "0bef80d2502c1b01147d"
+    },
+    {
+      "title": ", , Polo Lacoste noir homme – Avec étiquette, Marke: Lacoste, Zustand: Neu, mit Etikett, Größe: S, 15.00 €, 16.45 €",
+      "price": 15.0,
+      "url": "https://www.vinted.de/items/10993750729-polo-lacoste-noir-homme-avec-etiquette",
+      "rule": "Ralph Lauren/Lacoste Polos <= 15",
+      "id": "9431cfb9f1312407fa30"
+    },
+    {
+      "title": ", , Nike Dri-FIT Full Zip Track Jacket Nera - Taglia S - CW6111-010 - 100% Poliestere, Marke: Nike, Zustand: Sehr gut, Größe: S, 13.00 €, 14.35 €",
+      "price": 13.0,
+      "url": "https://www.vinted.de/items/10993752654-nike-dri-fit-full-zip-track-jacket-nera-taglia-s-cw6111-010-100-poliestere",
+      "rule": "Nike Fußball Track Jackets <= 15",
+      "id": "6071fe88085f0dac68ba"
+    },
+    {
+      "title": ", , giacca da rappresentanza / allenamento Nike dell'AS Roma (, Marke: Nike, Zustand: Gut, Größe: L, 15.00 €, 16.45 €",
+      "price": 15.0,
+      "url": "https://www.vinted.de/items/10993593715-giacca-da-rappresentanza-allenamento-nike-dellas-roma",
+      "rule": "Nike Fußball Track Jackets <= 15",
+      "id": "31aa8cdc21fb48df7cc0"
+    },
+    {
+      "title": ", , Gilet sweat à capuche Nike full zip - Taille S, Marke: Nike, Zustand: Sehr gut, Größe: S, 10.00 €, 11.20 €",
+      "price": 10.0,
+      "url": "https://www.vinted.de/items/10993298190-gilet-sweat-a-capuche-nike-full-zip-taille-s",
+      "rule": "Nike Fußball Track Jackets <= 15",
+      "id": "fc66554fcdb86602d7c3"
+    },
+    {
+      "title": ", , Giacca tuta Nike Dri-FIT Academy bianca e nera, Marke: Nike, Zustand: Neu, ohne Etikett, Größe: S, 12.99 €, 14.34 €",
+      "price": 12.99,
+      "url": "https://www.vinted.de/items/10990930748-giacca-tuta-nike-dri-fit-academy-bianca-e-nera",
+      "rule": "Nike Fußball Track Jackets <= 15",
+      "id": "e72376d56e6da529963d"
+    },
+    {
+      "title": ", , Felpa Giacca Track Jacket Donna Nike Air Giallo Acceso Bande Logate - Taglia XS, Marke: Nike, Zustand: Sehr gut, Größe: XS, 10.00 €, 11.20 €",
+      "price": 10.0,
+      "url": "https://www.vinted.de/items/10992960081-felpa-giacca-track-jacket-donna-nike-air-giallo-acceso-bande-logate-taglia-xs",
+      "rule": "Nike Fußball Track Jackets <= 15",
+      "id": "f462b3eb072c6855f458"
+    },
+    {
+      "title": ", , Nike Dri-FIT Herren Trainingsjacke – Blau Weiß Football Track Jacket M, Marke: Nike, Zustand: Gut, Größe: M, 14.00 €, 15.40 €",
+      "price": 14.0,
+      "url": "https://www.vinted.de/items/10992754123-nike-dri-fit-herren-trainingsjacke-blau-weiss-football-track-jacket-m",
+      "rule": "Nike Fußball Track Jackets <= 15",
+      "id": "59785bcb32d573b9f6b9"
+    },
+    {
+      "title": ", , Felpa Nike tech, Marke: Nike, Zustand: Sehr gut, Größe: XS, 15.00 €, 16.45 €",
+      "price": 15.0,
+      "url": "https://www.vinted.de/items/10966573197-felpa-nike-tech",
+      "rule": "Nike Fußball Track Jackets <= 15",
+      "id": "273f797e648da324f5df"
+    },
+    {
+      "title": ", , Veste de survêtement coupe vent zippée Nike Dri-FIT blanc marine Homme taille XL sport rétro #2286, Marke: Nike, Zustand: Gut, Größe: XL, 14.00 €, 15.40 €",
+      "price": 14.0,
+      "url": "https://www.vinted.de/items/10992276837-veste-de-survetement-coupe-vent-zippee-nike-dri-fit-blanc-marine-homme-taille-xl-sport-retro-2286",
+      "rule": "Nike Fußball Track Jackets <= 15",
+      "id": "a0d8630468b777e0e6d1"
+    },
+    {
+      "title": ", , Nike Track Jacket / Zipper – Neon Grün, Marke: Nike, Zustand: Neu, ohne Etikett, Größe: M, 14.99 €, 16.44 €",
+      "price": 14.99,
+      "url": "https://www.vinted.de/items/10990718549-nike-track-jacket-zipper-neon-grun",
+      "rule": "Nike Fußball Track Jackets <= 15",
+      "id": "b9234da19caa772607c4"
+    },
+    {
+      "title": ", , Nike Trainingsjacke Rot Kinder Gr. M 140-152 cm Track Jacket Sportjacke Jungen, Marke: Nike, Zustand: Sehr gut, Größe: 12 Jahre / 152, 14.99 €, 16.44 €",
+      "price": 14.99,
+      "url": "https://www.vinted.de/items/10991281204-nike-trainingsjacke-rot-kinder-gr-m-140-152-cm-track-jacket-sportjacke-jungen",
+      "rule": "Nike Fußball Track Jackets <= 15",
+      "id": "ed242b5563b03f6a0b35"
+    },
+    {
+      "title": ", , Giacca Tuta Nike Sportswear Taglia S - Grigia / Viola - Zip Intera 💜🩶, Marke: Nike, Zustand: Gut, Größe: S, 14.00 €, 15.40 €",
+      "price": 14.0,
+      "url": "https://www.vinted.de/items/10991326115-giacca-tuta-nike-sportswear-taglia-s-grigia-viola-zip-intera",
+      "rule": "Nike Fußball Track Jackets <= 15",
+      "id": "1c9b6a7e5ec56236e2b3"
+    },
+    {
+      "title": ", , Nike Track Jacket Trainingsjack Dri-Fit paars Logo L, Marke: Nike, Zustand: Sehr gut, Größe: L, 13.00 €, 14.35 €",
+      "price": 13.0,
+      "url": "https://www.vinted.de/items/10991174260-nike-track-jacket-trainingsjack-dri-fit-paars-logo-l",
+      "rule": "Nike Fußball Track Jackets <= 15",
+      "id": "c50683fb9acd4cf96634"
+    },
+    {
+      "title": ", , Giacca tuta originale Nike Juventus Dri-FIT bianco nera - XL Junior (fino a 16 anni / 158-170 cm), Marke: Nike, Zustand: Sehr gut, Größe: XL, 10.00 €, 11.20 €",
+      "price": 10.0,
+      "url": "https://www.vinted.de/items/10990890735-giacca-tuta-originale-nike-juventus-dri-fit-bianco-nera-xl-junior-fino-a-16-anni-158-170-cm",
+      "rule": "Nike Fußball Track Jackets <= 15",
+      "id": "9dd6b77af6bca6205b2c"
+    },
+    {
+      "title": ", , Nike Track Jacket Dri-Fit Volledige Rits Grijs zwart M, Marke: Nike, Zustand: Sehr gut, Größe: M, 14.00 €, 15.40 €",
+      "price": 14.0,
+      "url": "https://www.vinted.de/items/10990451523-nike-track-jacket-dri-fit-volledige-rits-grijs-zwart-m",
+      "rule": "Nike Fußball Track Jackets <= 15",
+      "id": "898adb5c28a562e88e57"
+    },
+    {
+      "title": ", , Nike Vintage 2000s Colorblock Track Jacket Navy Light Blue White Full Zip Size M, Marke: Nike, Zustand: Sehr gut, Größe: M, 12.00 €, 13.30 €",
+      "price": 12.0,
+      "url": "https://www.vinted.de/items/10989381493-nike-vintage-2000s-colorblock-track-jacket-navy-light-blue-white-full-zip-size-m",
+      "rule": "Nike Fußball Track Jackets <= 15",
+      "id": "73625ac7f8696d006997"
+    }
+  ]
 }
