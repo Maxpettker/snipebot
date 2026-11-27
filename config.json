@@ -1,0 +1,55 @@
+{
+  "country": "de",
+  "currency": "EUR",
+  "max_new_items_per_search": 20,
+  "searches": [
+    {
+      "name": "Trackpants <= 11",
+      "query": "trackpants",
+      "max_price": 11,
+      "keywords": [
+        "trackpants",
+        "trainingshose",
+        "track hose"
+      ]
+    },
+    {
+      "name": "Nike/Fußball Trainingsanzüge <= 20",
+      "query": "trainingsanzug",
+      "max_price": 20,
+      "keywords": [
+        "nike",
+        "barcelona",
+        "fc barcelona",
+        "real madrid",
+        "football",
+        "fußball",
+        "adidas"
+      ]
+    },
+    {
+      "name": "Ralph Lauren/Lacoste Polos <= 15",
+      "query": "polo",
+      "max_price": 15,
+      "keywords": [
+        "ralph lauren",
+        "polo ralph lauren",
+        "lacoste"
+      ]
+    },
+    {
+      "name": "Nike Fußball Track Jackets <= 15",
+      "query": "nike track jacket",
+      "max_price": 15,
+      "keywords": [
+        "nike",
+        "track jacket",
+        "barcelona",
+        "fc barcelona",
+        "real madrid",
+        "fußball",
+        "football"
+      ]
+    }
+  ]
+}
